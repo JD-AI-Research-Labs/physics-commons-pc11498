@@ -1,0 +1,3 @@
+3367 prefixes, 2376 signed starts with deficits, 1011 negative shifts, 14108 barrier states
+23180 states in the pinned legal-order check
+30 exact generator checks passed
